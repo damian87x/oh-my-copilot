@@ -74,7 +74,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "@slack/bolt": "^5.1.0",
+    "@slack/bolt": "^5.2.0",
     "node-notifier": "^12.1.0"
   },
   "overrides": {
