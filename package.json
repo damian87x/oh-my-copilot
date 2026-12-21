@@ -73,8 +73,8 @@
     "vitest": "^5.1.0"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
-    "@slack/bolt": "^5.1.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@slack/bolt": "^5.2.1",
     "node-notifier": "^12.1.0"
   },
   "overrides": {
